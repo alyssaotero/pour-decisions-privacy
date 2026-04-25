@@ -29,3 +29,12 @@ If you have any questions about this privacy policy please contact us at:
 otero.ae@gmail.com
 Changes to This Policy
 We may update this policy from time to time. We will notify you of any changes by posting the new policy in the app.
+
+## Account Deletion
+
+To request deletion of your account and all associated data, please email us at:
+otero.ae@gmail.com
+
+Please include "Account Deletion Request" in the subject line. We will process your request within 30 days.
+
+You can also delete your uploaded photos directly within the app at any time.
